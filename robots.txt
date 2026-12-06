@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puneethvarma111.github.io/dekhoseekho/sitemap.xml
